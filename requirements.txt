@@ -1,7 +1,7 @@
 fastapi
 uvicorn[standard]
 ultralytics
-opencv-python
+opencv-python-headless
 psutil
 python-multipart
 jinja2
